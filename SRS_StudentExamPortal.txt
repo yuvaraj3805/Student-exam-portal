@@ -1,0 +1,21 @@
+Purpose:
+  Secure Student Exam Result Portal for students to view results and for admin to upload results.
+
+Functional Requirements:
+  - User login (student) with username & password
+  - Admin login to upload/update student results
+  - Students view only their own results
+  - Logout and session timeout
+
+Non-Functional:
+  - Passwords hashed
+  - Prepared statements to avoid SQL injection
+  - Session regeneration on login
+  - App runs in Docker and Kubernetes
+
+Constraints:
+  - PHP + MySQL; run on Docker and Minikube
+Acceptance Criteria:
+  - Valid login redirects to dashboard
+  - Invalid access blocked (401/redirect)
+  - Session cookies secure & regenerated

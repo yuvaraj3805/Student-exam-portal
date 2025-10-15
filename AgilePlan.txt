@@ -1,0 +1,13 @@
+User Story 1:
+  As a student, I want to log in securely so I can view my exam results.
+
+User Story 2:
+  As an admin, I want to upload results so students can view them.
+
+Sprint (1 week):
+ Day1-2: Create PHP pages + DB schema
+ Day3: Implement authentication + session security
+ Day4: Create Dockerfile + test with Docker
+ Day5: Create Kubernetes manifests + deploy to Minikube
+ Day6: Testing + threat analysis
+ Day7: Final demo & screenshots

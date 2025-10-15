@@ -1,0 +1,11 @@
+Threat 1:
+  Name: Session hijacking
+  STRIDE: Information Disclosure / Elevation of Privilege
+  Attack: Steal session cookie → impersonate user
+  Mitigation: Use session_regenerate_id on login, set cookie flags (HttpOnly, Secure), short session timeout.
+
+Threat 2:
+  Name: SQL Injection to change grades
+  STRIDE: Tampering
+  Attack: Inject SQL via form fields
+  Mitigation: Use prepared statements / parameterized queries, input validation.

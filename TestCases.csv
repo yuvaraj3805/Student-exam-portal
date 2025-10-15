@@ -1,0 +1,4 @@
+TCID,Type,Description,Expected
+TC01,Functional,Login with valid credentials,Redirect to dashboard
+TC02,Security,Login with SQL payload,Prevent login and show error
+TC03,Negative,Access result.php without login,Redirect to login page
